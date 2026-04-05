@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Dark Theme Colors -->
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <color name="cyber_dark">#0F1115</color>  <!-- Deep Black/Blue -->
-    <color name="cyber_card">#1A1D24</color>  <!-- Slightly lighter for boxes -->
-    <color name="cyber_green">#1DB954</color> <!-- Neon Hacker Green -->
-    <color name="cyber_green_dark">#14853B</color>
-    <color name="text_hint">#8A8D93</color>
-    <color name="danger_red">#FF4C4C</color>
+    <color name="cyber_dark">#0A0F14</color>
+    <color name="cyber_card">#161B22</color>
+    <color name="bg_grey">#F5F5F5</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="text_hint">#8B949E</color>
+    <color name="text_grey">#8A8D93</color>
+
+    <color name="black">#000000</color>
+    <color name="cyber_green">#1DB954</color>
+    <color name="danger_red">#F85149</color>
+    <color name="login_blue">#246BFD</color>
+    <color name="login_blue_light">#E9F0FF</color>
 </resources>

@@ -8,14 +8,18 @@ import androidx.appcompat.app.AppCompatActivity
 class SplashActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_splash)
 
-        supportActionBar?.hide() // Upar ki patti hide karne ke liye
+        // Tumhari layout file ka naam 'splash.xml' hai
+        setContentView(R.layout.splash)
 
-        // 2 Second (2000 ms) baad Main screen pe jayega
+        // Title bar hide karne ke liye
+        supportActionBar?.hide()
+
+        // 2 Second ke baad Login Screen par bhejega
         Handler(Looper.getMainLooper()).postDelayed({
-            startActivity(Intent(this, MainActivity::class.java))
-            finish()
+            val intent = Intent(this, LoginActivity::class.java)
+            startActivity(intent)
+            finish() // Taki user back dabane par wapas splash par na aaye
         }, 2000)
     }
 }
